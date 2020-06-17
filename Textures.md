@@ -1,4 +1,4 @@
-# What are textures ? 
+# What are Textures ? 
 
 Textures are raw image data that can be taken from a ``.png`` or ``.jpg`` file. It creates a ``GL_TEXTURE_2D`` from that raw image data and has a ``Texture ID`` that can be used to render images on  the screen.
 
