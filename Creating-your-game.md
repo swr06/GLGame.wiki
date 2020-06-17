@@ -3,8 +3,8 @@
 You need to inherit from the ``Game`` class to handle events and updates. It is done like this : 
 
 ``class DemoGame : public Game
-{
-public:
+  {
+        public:
 	DemoGame()
 	{
                 // This is manditory
