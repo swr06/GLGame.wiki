@@ -13,5 +13,6 @@ Since ``Textures`` call OpenGL functions, OpenGL and the window need to be initi
 - To have textures in the derived ``Game`` class, use ``Texture*`` (Texture Pointers)
 - You can do it after construction of the derived class.
 
-``DemoGame game_1``
+``DemoGame game_1;``
+And then create it like this : 
 ``Texture my_texture("MyTexture.png")``
